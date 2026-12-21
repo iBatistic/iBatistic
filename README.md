@@ -75,14 +75,14 @@ Open to research collaborations, master, PhD and postdoc inquiries, as well for 
 
 <a href="https://github.com/iBatistic">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://cust-github-readme-stats.vercel.app/api?username=iBatistic&show_icons=true&theme=vision-friendly-dark&hide_border=true" width="49%">
-    <img alt="GitHub stats" src="https://cust-github-readme-stats.vercel.app/api?username=iBatistic&show_icons=true&theme=default&hide_border=true" width="49%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stats-vision-friendly-dark.svg" width="49%">
+    <img alt="GitHub stats and letter rank" src="assets/stats-default.svg" width="49%">
   </picture>
 </a>
 <a href="https://github.com/iBatistic">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://cust-github-readme-stats.vercel.app/api/top-langs/?username=iBatistic&layout=compact&theme=vision-friendly-dark&hide_border=true" width="41%">
-    <img alt="Top languages" src="https://cust-github-readme-stats.vercel.app/api/top-langs/?username=iBatistic&layout=compact&theme=default&hide_border=true" width="41%">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/languages-vision-friendly-dark.svg" width="41%">
+    <img alt="Top languages" src="assets/languages-default.svg" width="41%">
   </picture>
 </a>
 
