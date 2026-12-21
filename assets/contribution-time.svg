@@ -1,0 +1,239 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="721" height="284" viewBox="0 0 721 284">
+<title>Public contributions by weekday and hour (UTC)</title>
+<desc>Pushes, opened issues and pull requests, comments and reviews.</desc>
+<style>
+  text { font: 13px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; fill: #59636e }
+  .heading { font-size: 17px; font-weight: 600; fill: #1f2328 }
+  .c0 { fill: #eff2f5 } .c1 { fill: #c6e5ff } .c2 { fill: #83c5ff }
+  .c3 { fill: #399af7 } .c4 { fill: #0969da } .c5 { fill: #064694 }
+  @media (prefers-color-scheme: dark) {
+    text { fill: #a4afbd } .heading { fill: #f0f6fc }
+    .c0 { fill: #212830 } .c1 { fill: #113665 } .c2 { fill: #16519d }
+    .c3 { fill: #1f79dc } .c4 { fill: #58a6ff } .c5 { fill: #abe1ff }
+  }
+</style>
+<text class="heading" x="9" y="23">Public contributions by weekday and hour</text>
+<text x="713" y="23" text-anchor="end">UTC</text>
+<text x="57" y="51" text-anchor="middle">00</text>
+<text x="85" y="51" text-anchor="middle">01</text>
+<text x="113" y="51" text-anchor="middle">02</text>
+<text x="141" y="51" text-anchor="middle">03</text>
+<text x="169" y="51" text-anchor="middle">04</text>
+<text x="197" y="51" text-anchor="middle">05</text>
+<text x="225" y="51" text-anchor="middle">06</text>
+<text x="253" y="51" text-anchor="middle">07</text>
+<text x="281" y="51" text-anchor="middle">08</text>
+<text x="309" y="51" text-anchor="middle">09</text>
+<text x="337" y="51" text-anchor="middle">10</text>
+<text x="365" y="51" text-anchor="middle">11</text>
+<text x="393" y="51" text-anchor="middle">12</text>
+<text x="421" y="51" text-anchor="middle">13</text>
+<text x="449" y="51" text-anchor="middle">14</text>
+<text x="477" y="51" text-anchor="middle">15</text>
+<text x="505" y="51" text-anchor="middle">16</text>
+<text x="533" y="51" text-anchor="middle">17</text>
+<text x="561" y="51" text-anchor="middle">18</text>
+<text x="589" y="51" text-anchor="middle">19</text>
+<text x="617" y="51" text-anchor="middle">20</text>
+<text x="645" y="51" text-anchor="middle">21</text>
+<text x="673" y="51" text-anchor="middle">22</text>
+<text x="701" y="51" text-anchor="middle">23</text>
+<g transform="translate(0 60)">
+  <text x="37" y="17" text-anchor="end">Mon</text>
+  <rect x="45" width="24" height="24" rx="4" class="c0"><title>Mon 00:00 UTC · 0</title></rect>
+  <rect x="73" width="24" height="24" rx="4" class="c0"><title>Mon 01:00 UTC · 0</title></rect>
+  <rect x="101" width="24" height="24" rx="4" class="c0"><title>Mon 02:00 UTC · 0</title></rect>
+  <rect x="129" width="24" height="24" rx="4" class="c0"><title>Mon 03:00 UTC · 0</title></rect>
+  <rect x="157" width="24" height="24" rx="4" class="c0"><title>Mon 04:00 UTC · 0</title></rect>
+  <rect x="185" width="24" height="24" rx="4" class="c1"><title>Mon 05:00 UTC · 2</title></rect>
+  <rect x="213" width="24" height="24" rx="4" class="c2"><title>Mon 06:00 UTC · 8</title></rect>
+  <rect x="241" width="24" height="24" rx="4" class="c2"><title>Mon 07:00 UTC · 11</title></rect>
+  <rect x="269" width="24" height="24" rx="4" class="c2"><title>Mon 08:00 UTC · 7</title></rect>
+  <rect x="297" width="24" height="24" rx="4" class="c3"><title>Mon 09:00 UTC · 12</title></rect>
+  <rect x="325" width="24" height="24" rx="4" class="c3"><title>Mon 10:00 UTC · 13</title></rect>
+  <rect x="353" width="24" height="24" rx="4" class="c4"><title>Mon 11:00 UTC · 18</title></rect>
+  <rect x="381" width="24" height="24" rx="4" class="c2"><title>Mon 12:00 UTC · 10</title></rect>
+  <rect x="409" width="24" height="24" rx="4" class="c4"><title>Mon 13:00 UTC · 17</title></rect>
+  <rect x="437" width="24" height="24" rx="4" class="c2"><title>Mon 14:00 UTC · 9</title></rect>
+  <rect x="465" width="24" height="24" rx="4" class="c1"><title>Mon 15:00 UTC · 5</title></rect>
+  <rect x="493" width="24" height="24" rx="4" class="c2"><title>Mon 16:00 UTC · 7</title></rect>
+  <rect x="521" width="24" height="24" rx="4" class="c2"><title>Mon 17:00 UTC · 6</title></rect>
+  <rect x="549" width="24" height="24" rx="4" class="c2"><title>Mon 18:00 UTC · 10</title></rect>
+  <rect x="577" width="24" height="24" rx="4" class="c1"><title>Mon 19:00 UTC · 2</title></rect>
+  <rect x="605" width="24" height="24" rx="4" class="c2"><title>Mon 20:00 UTC · 7</title></rect>
+  <rect x="633" width="24" height="24" rx="4" class="c2"><title>Mon 21:00 UTC · 10</title></rect>
+  <rect x="661" width="24" height="24" rx="4" class="c1"><title>Mon 22:00 UTC · 5</title></rect>
+  <rect x="689" width="24" height="24" rx="4" class="c0"><title>Mon 23:00 UTC · 0</title></rect>
+</g>
+<g transform="translate(0 88)">
+  <text x="37" y="17" text-anchor="end">Tue</text>
+  <rect x="45" width="24" height="24" rx="4" class="c0"><title>Tue 00:00 UTC · 0</title></rect>
+  <rect x="73" width="24" height="24" rx="4" class="c0"><title>Tue 01:00 UTC · 0</title></rect>
+  <rect x="101" width="24" height="24" rx="4" class="c0"><title>Tue 02:00 UTC · 0</title></rect>
+  <rect x="129" width="24" height="24" rx="4" class="c0"><title>Tue 03:00 UTC · 0</title></rect>
+  <rect x="157" width="24" height="24" rx="4" class="c0"><title>Tue 04:00 UTC · 0</title></rect>
+  <rect x="185" width="24" height="24" rx="4" class="c1"><title>Tue 05:00 UTC · 3</title></rect>
+  <rect x="213" width="24" height="24" rx="4" class="c1"><title>Tue 06:00 UTC · 4</title></rect>
+  <rect x="241" width="24" height="24" rx="4" class="c1"><title>Tue 07:00 UTC · 4</title></rect>
+  <rect x="269" width="24" height="24" rx="4" class="c2"><title>Tue 08:00 UTC · 10</title></rect>
+  <rect x="297" width="24" height="24" rx="4" class="c2"><title>Tue 09:00 UTC · 9</title></rect>
+  <rect x="325" width="24" height="24" rx="4" class="c2"><title>Tue 10:00 UTC · 10</title></rect>
+  <rect x="353" width="24" height="24" rx="4" class="c4"><title>Tue 11:00 UTC · 20</title></rect>
+  <rect x="381" width="24" height="24" rx="4" class="c2"><title>Tue 12:00 UTC · 9</title></rect>
+  <rect x="409" width="24" height="24" rx="4" class="c2"><title>Tue 13:00 UTC · 6</title></rect>
+  <rect x="437" width="24" height="24" rx="4" class="c3"><title>Tue 14:00 UTC · 15</title></rect>
+  <rect x="465" width="24" height="24" rx="4" class="c2"><title>Tue 15:00 UTC · 8</title></rect>
+  <rect x="493" width="24" height="24" rx="4" class="c1"><title>Tue 16:00 UTC · 5</title></rect>
+  <rect x="521" width="24" height="24" rx="4" class="c1"><title>Tue 17:00 UTC · 3</title></rect>
+  <rect x="549" width="24" height="24" rx="4" class="c1"><title>Tue 18:00 UTC · 3</title></rect>
+  <rect x="577" width="24" height="24" rx="4" class="c2"><title>Tue 19:00 UTC · 9</title></rect>
+  <rect x="605" width="24" height="24" rx="4" class="c3"><title>Tue 20:00 UTC · 16</title></rect>
+  <rect x="633" width="24" height="24" rx="4" class="c2"><title>Tue 21:00 UTC · 11</title></rect>
+  <rect x="661" width="24" height="24" rx="4" class="c2"><title>Tue 22:00 UTC · 6</title></rect>
+  <rect x="689" width="24" height="24" rx="4" class="c0"><title>Tue 23:00 UTC · 0</title></rect>
+</g>
+<g transform="translate(0 116)">
+  <text x="37" y="17" text-anchor="end">Wed</text>
+  <rect x="45" width="24" height="24" rx="4" class="c0"><title>Wed 00:00 UTC · 0</title></rect>
+  <rect x="73" width="24" height="24" rx="4" class="c0"><title>Wed 01:00 UTC · 0</title></rect>
+  <rect x="101" width="24" height="24" rx="4" class="c0"><title>Wed 02:00 UTC · 0</title></rect>
+  <rect x="129" width="24" height="24" rx="4" class="c0"><title>Wed 03:00 UTC · 0</title></rect>
+  <rect x="157" width="24" height="24" rx="4" class="c0"><title>Wed 04:00 UTC · 0</title></rect>
+  <rect x="185" width="24" height="24" rx="4" class="c0"><title>Wed 05:00 UTC · 0</title></rect>
+  <rect x="213" width="24" height="24" rx="4" class="c1"><title>Wed 06:00 UTC · 2</title></rect>
+  <rect x="241" width="24" height="24" rx="4" class="c2"><title>Wed 07:00 UTC · 6</title></rect>
+  <rect x="269" width="24" height="24" rx="4" class="c3"><title>Wed 08:00 UTC · 14</title></rect>
+  <rect x="297" width="24" height="24" rx="4" class="c3"><title>Wed 09:00 UTC · 13</title></rect>
+  <rect x="325" width="24" height="24" rx="4" class="c5"><title>Wed 10:00 UTC · 28</title></rect>
+  <rect x="353" width="24" height="24" rx="4" class="c2"><title>Wed 11:00 UTC · 6</title></rect>
+  <rect x="381" width="24" height="24" rx="4" class="c2"><title>Wed 12:00 UTC · 11</title></rect>
+  <rect x="409" width="24" height="24" rx="4" class="c2"><title>Wed 13:00 UTC · 6</title></rect>
+  <rect x="437" width="24" height="24" rx="4" class="c2"><title>Wed 14:00 UTC · 6</title></rect>
+  <rect x="465" width="24" height="24" rx="4" class="c2"><title>Wed 15:00 UTC · 6</title></rect>
+  <rect x="493" width="24" height="24" rx="4" class="c2"><title>Wed 16:00 UTC · 6</title></rect>
+  <rect x="521" width="24" height="24" rx="4" class="c1"><title>Wed 17:00 UTC · 5</title></rect>
+  <rect x="549" width="24" height="24" rx="4" class="c1"><title>Wed 18:00 UTC · 4</title></rect>
+  <rect x="577" width="24" height="24" rx="4" class="c1"><title>Wed 19:00 UTC · 4</title></rect>
+  <rect x="605" width="24" height="24" rx="4" class="c2"><title>Wed 20:00 UTC · 10</title></rect>
+  <rect x="633" width="24" height="24" rx="4" class="c1"><title>Wed 21:00 UTC · 3</title></rect>
+  <rect x="661" width="24" height="24" rx="4" class="c2"><title>Wed 22:00 UTC · 6</title></rect>
+  <rect x="689" width="24" height="24" rx="4" class="c0"><title>Wed 23:00 UTC · 0</title></rect>
+</g>
+<g transform="translate(0 144)">
+  <text x="37" y="17" text-anchor="end">Thu</text>
+  <rect x="45" width="24" height="24" rx="4" class="c0"><title>Thu 00:00 UTC · 0</title></rect>
+  <rect x="73" width="24" height="24" rx="4" class="c0"><title>Thu 01:00 UTC · 0</title></rect>
+  <rect x="101" width="24" height="24" rx="4" class="c0"><title>Thu 02:00 UTC · 0</title></rect>
+  <rect x="129" width="24" height="24" rx="4" class="c0"><title>Thu 03:00 UTC · 0</title></rect>
+  <rect x="157" width="24" height="24" rx="4" class="c0"><title>Thu 04:00 UTC · 0</title></rect>
+  <rect x="185" width="24" height="24" rx="4" class="c0"><title>Thu 05:00 UTC · 0</title></rect>
+  <rect x="213" width="24" height="24" rx="4" class="c1"><title>Thu 06:00 UTC · 4</title></rect>
+  <rect x="241" width="24" height="24" rx="4" class="c2"><title>Thu 07:00 UTC · 8</title></rect>
+  <rect x="269" width="24" height="24" rx="4" class="c1"><title>Thu 08:00 UTC · 5</title></rect>
+  <rect x="297" width="24" height="24" rx="4" class="c2"><title>Thu 09:00 UTC · 7</title></rect>
+  <rect x="325" width="24" height="24" rx="4" class="c3"><title>Thu 10:00 UTC · 16</title></rect>
+  <rect x="353" width="24" height="24" rx="4" class="c2"><title>Thu 11:00 UTC · 9</title></rect>
+  <rect x="381" width="24" height="24" rx="4" class="c1"><title>Thu 12:00 UTC · 1</title></rect>
+  <rect x="409" width="24" height="24" rx="4" class="c2"><title>Thu 13:00 UTC · 11</title></rect>
+  <rect x="437" width="24" height="24" rx="4" class="c1"><title>Thu 14:00 UTC · 1</title></rect>
+  <rect x="465" width="24" height="24" rx="4" class="c1"><title>Thu 15:00 UTC · 4</title></rect>
+  <rect x="493" width="24" height="24" rx="4" class="c3"><title>Thu 16:00 UTC · 12</title></rect>
+  <rect x="521" width="24" height="24" rx="4" class="c2"><title>Thu 17:00 UTC · 7</title></rect>
+  <rect x="549" width="24" height="24" rx="4" class="c2"><title>Thu 18:00 UTC · 9</title></rect>
+  <rect x="577" width="24" height="24" rx="4" class="c2"><title>Thu 19:00 UTC · 11</title></rect>
+  <rect x="605" width="24" height="24" rx="4" class="c2"><title>Thu 20:00 UTC · 9</title></rect>
+  <rect x="633" width="24" height="24" rx="4" class="c3"><title>Thu 21:00 UTC · 12</title></rect>
+  <rect x="661" width="24" height="24" rx="4" class="c2"><title>Thu 22:00 UTC · 6</title></rect>
+  <rect x="689" width="24" height="24" rx="4" class="c0"><title>Thu 23:00 UTC · 0</title></rect>
+</g>
+<g transform="translate(0 172)">
+  <text x="37" y="17" text-anchor="end">Fri</text>
+  <rect x="45" width="24" height="24" rx="4" class="c0"><title>Fri 00:00 UTC · 0</title></rect>
+  <rect x="73" width="24" height="24" rx="4" class="c0"><title>Fri 01:00 UTC · 0</title></rect>
+  <rect x="101" width="24" height="24" rx="4" class="c0"><title>Fri 02:00 UTC · 0</title></rect>
+  <rect x="129" width="24" height="24" rx="4" class="c0"><title>Fri 03:00 UTC · 0</title></rect>
+  <rect x="157" width="24" height="24" rx="4" class="c0"><title>Fri 04:00 UTC · 0</title></rect>
+  <rect x="185" width="24" height="24" rx="4" class="c0"><title>Fri 05:00 UTC · 0</title></rect>
+  <rect x="213" width="24" height="24" rx="4" class="c1"><title>Fri 06:00 UTC · 2</title></rect>
+  <rect x="241" width="24" height="24" rx="4" class="c3"><title>Fri 07:00 UTC · 12</title></rect>
+  <rect x="269" width="24" height="24" rx="4" class="c1"><title>Fri 08:00 UTC · 5</title></rect>
+  <rect x="297" width="24" height="24" rx="4" class="c4"><title>Fri 09:00 UTC · 20</title></rect>
+  <rect x="325" width="24" height="24" rx="4" class="c3"><title>Fri 10:00 UTC · 14</title></rect>
+  <rect x="353" width="24" height="24" rx="4" class="c3"><title>Fri 11:00 UTC · 13</title></rect>
+  <rect x="381" width="24" height="24" rx="4" class="c1"><title>Fri 12:00 UTC · 5</title></rect>
+  <rect x="409" width="24" height="24" rx="4" class="c3"><title>Fri 13:00 UTC · 12</title></rect>
+  <rect x="437" width="24" height="24" rx="4" class="c3"><title>Fri 14:00 UTC · 13</title></rect>
+  <rect x="465" width="24" height="24" rx="4" class="c2"><title>Fri 15:00 UTC · 8</title></rect>
+  <rect x="493" width="24" height="24" rx="4" class="c2"><title>Fri 16:00 UTC · 11</title></rect>
+  <rect x="521" width="24" height="24" rx="4" class="c1"><title>Fri 17:00 UTC · 4</title></rect>
+  <rect x="549" width="24" height="24" rx="4" class="c1"><title>Fri 18:00 UTC · 5</title></rect>
+  <rect x="577" width="24" height="24" rx="4" class="c1"><title>Fri 19:00 UTC · 2</title></rect>
+  <rect x="605" width="24" height="24" rx="4" class="c1"><title>Fri 20:00 UTC · 4</title></rect>
+  <rect x="633" width="24" height="24" rx="4" class="c2"><title>Fri 21:00 UTC · 7</title></rect>
+  <rect x="661" width="24" height="24" rx="4" class="c1"><title>Fri 22:00 UTC · 2</title></rect>
+  <rect x="689" width="24" height="24" rx="4" class="c0"><title>Fri 23:00 UTC · 0</title></rect>
+</g>
+<g transform="translate(0 200)">
+  <text x="37" y="17" text-anchor="end">Sat</text>
+  <rect x="45" width="24" height="24" rx="4" class="c0"><title>Sat 00:00 UTC · 0</title></rect>
+  <rect x="73" width="24" height="24" rx="4" class="c0"><title>Sat 01:00 UTC · 0</title></rect>
+  <rect x="101" width="24" height="24" rx="4" class="c0"><title>Sat 02:00 UTC · 0</title></rect>
+  <rect x="129" width="24" height="24" rx="4" class="c0"><title>Sat 03:00 UTC · 0</title></rect>
+  <rect x="157" width="24" height="24" rx="4" class="c1"><title>Sat 04:00 UTC · 1</title></rect>
+  <rect x="185" width="24" height="24" rx="4" class="c1"><title>Sat 05:00 UTC · 1</title></rect>
+  <rect x="213" width="24" height="24" rx="4" class="c1"><title>Sat 06:00 UTC · 3</title></rect>
+  <rect x="241" width="24" height="24" rx="4" class="c1"><title>Sat 07:00 UTC · 5</title></rect>
+  <rect x="269" width="24" height="24" rx="4" class="c1"><title>Sat 08:00 UTC · 5</title></rect>
+  <rect x="297" width="24" height="24" rx="4" class="c1"><title>Sat 09:00 UTC · 1</title></rect>
+  <rect x="325" width="24" height="24" rx="4" class="c1"><title>Sat 10:00 UTC · 5</title></rect>
+  <rect x="353" width="24" height="24" rx="4" class="c2"><title>Sat 11:00 UTC · 6</title></rect>
+  <rect x="381" width="24" height="24" rx="4" class="c0"><title>Sat 12:00 UTC · 0</title></rect>
+  <rect x="409" width="24" height="24" rx="4" class="c0"><title>Sat 13:00 UTC · 0</title></rect>
+  <rect x="437" width="24" height="24" rx="4" class="c1"><title>Sat 14:00 UTC · 2</title></rect>
+  <rect x="465" width="24" height="24" rx="4" class="c1"><title>Sat 15:00 UTC · 1</title></rect>
+  <rect x="493" width="24" height="24" rx="4" class="c1"><title>Sat 16:00 UTC · 2</title></rect>
+  <rect x="521" width="24" height="24" rx="4" class="c0"><title>Sat 17:00 UTC · 0</title></rect>
+  <rect x="549" width="24" height="24" rx="4" class="c1"><title>Sat 18:00 UTC · 1</title></rect>
+  <rect x="577" width="24" height="24" rx="4" class="c1"><title>Sat 19:00 UTC · 1</title></rect>
+  <rect x="605" width="24" height="24" rx="4" class="c1"><title>Sat 20:00 UTC · 1</title></rect>
+  <rect x="633" width="24" height="24" rx="4" class="c1"><title>Sat 21:00 UTC · 3</title></rect>
+  <rect x="661" width="24" height="24" rx="4" class="c1"><title>Sat 22:00 UTC · 1</title></rect>
+  <rect x="689" width="24" height="24" rx="4" class="c0"><title>Sat 23:00 UTC · 0</title></rect>
+</g>
+<g transform="translate(0 228)">
+  <text x="37" y="17" text-anchor="end">Sun</text>
+  <rect x="45" width="24" height="24" rx="4" class="c0"><title>Sun 00:00 UTC · 0</title></rect>
+  <rect x="73" width="24" height="24" rx="4" class="c0"><title>Sun 01:00 UTC · 0</title></rect>
+  <rect x="101" width="24" height="24" rx="4" class="c0"><title>Sun 02:00 UTC · 0</title></rect>
+  <rect x="129" width="24" height="24" rx="4" class="c0"><title>Sun 03:00 UTC · 0</title></rect>
+  <rect x="157" width="24" height="24" rx="4" class="c0"><title>Sun 04:00 UTC · 0</title></rect>
+  <rect x="185" width="24" height="24" rx="4" class="c0"><title>Sun 05:00 UTC · 0</title></rect>
+  <rect x="213" width="24" height="24" rx="4" class="c0"><title>Sun 06:00 UTC · 0</title></rect>
+  <rect x="241" width="24" height="24" rx="4" class="c0"><title>Sun 07:00 UTC · 0</title></rect>
+  <rect x="269" width="24" height="24" rx="4" class="c1"><title>Sun 08:00 UTC · 3</title></rect>
+  <rect x="297" width="24" height="24" rx="4" class="c0"><title>Sun 09:00 UTC · 0</title></rect>
+  <rect x="325" width="24" height="24" rx="4" class="c1"><title>Sun 10:00 UTC · 4</title></rect>
+  <rect x="353" width="24" height="24" rx="4" class="c1"><title>Sun 11:00 UTC · 2</title></rect>
+  <rect x="381" width="24" height="24" rx="4" class="c1"><title>Sun 12:00 UTC · 1</title></rect>
+  <rect x="409" width="24" height="24" rx="4" class="c2"><title>Sun 13:00 UTC · 8</title></rect>
+  <rect x="437" width="24" height="24" rx="4" class="c1"><title>Sun 14:00 UTC · 1</title></rect>
+  <rect x="465" width="24" height="24" rx="4" class="c0"><title>Sun 15:00 UTC · 0</title></rect>
+  <rect x="493" width="24" height="24" rx="4" class="c1"><title>Sun 16:00 UTC · 1</title></rect>
+  <rect x="521" width="24" height="24" rx="4" class="c1"><title>Sun 17:00 UTC · 1</title></rect>
+  <rect x="549" width="24" height="24" rx="4" class="c1"><title>Sun 18:00 UTC · 1</title></rect>
+  <rect x="577" width="24" height="24" rx="4" class="c1"><title>Sun 19:00 UTC · 4</title></rect>
+  <rect x="605" width="24" height="24" rx="4" class="c3"><title>Sun 20:00 UTC · 13</title></rect>
+  <rect x="633" width="24" height="24" rx="4" class="c2"><title>Sun 21:00 UTC · 7</title></rect>
+  <rect x="661" width="24" height="24" rx="4" class="c1"><title>Sun 22:00 UTC · 1</title></rect>
+  <rect x="689" width="24" height="24" rx="4" class="c1"><title>Sun 23:00 UTC · 1</title></rect>
+</g>
+<text x="9" y="277">804 events · Feb 2021 – 11 Dec 2026</text>
+<text x="543" y="277">Fewer</text>
+<rect x="587" y="266" width="12" height="12" rx="2" class="c0"/>
+<rect x="602" y="266" width="12" height="12" rx="2" class="c1"/>
+<rect x="617" y="266" width="12" height="12" rx="2" class="c2"/>
+<rect x="632" y="266" width="12" height="12" rx="2" class="c3"/>
+<rect x="647" y="266" width="12" height="12" rx="2" class="c4"/>
+<rect x="662" y="266" width="12" height="12" rx="2" class="c5"/>
+<text x="682" y="277">More</text>
+</svg>

@@ -108,12 +108,7 @@ Open to research collaborations, master, PhD and postdoc inquiries, as well for 
 </a>
 
 <div align="center">
-  <a href="https://next.ossinsight.io/widgets/official/analyze-user-contribution-time-distribution?user_id=19718956&period=all_times">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://next.ossinsight.io/widgets/official/analyze-user-contribution-time-distribution/thumbnail.png?user_id=19718956&period=all_times&image_size=auto&color_scheme=dark" width="721">
-      <img alt="Contribution time distribution of @iBatistic" src="https://next.ossinsight.io/widgets/official/analyze-user-contribution-time-distribution/thumbnail.png?user_id=19718956&period=all_times&image_size=auto&color_scheme=light" width="721">
-    </picture>
-  </a>
+  <img alt="Public GitHub contributions by weekday and hour (UTC)" src="assets/contribution-time.svg" width="721">
 </div>
 
 <!-- LINKS -->
