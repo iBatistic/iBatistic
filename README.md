@@ -86,13 +86,6 @@ Open to research collaborations, master, PhD and postdoc inquiries, as well for 
   </picture>
 </a>
 
-<a href="https://github.com/iBatistic">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=iBatistic&theme=dark&hide_border=true" width="49%">
-    <img alt="GitHub streak" src="https://streak-stats.demolab.com/?user=iBatistic&hide_border=true" width="49%">
-  </picture>
-</a>
-
 </div>
 
 <!--START_SECTION:github-stats-->
