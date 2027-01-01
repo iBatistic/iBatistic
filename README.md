@@ -62,11 +62,11 @@ Open to research collaborations, master, PhD and postdoc inquiries, as well for 
 ## Recent activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#866](https://github.com/solids4foam/solids4foam/pull/866#issuecomment-7728725653) in [solids4foam/solids4foam](https://github.com/solids4foam/solids4foam)
-2. ℹ️ Merged PR [#870](https://github.com/solids4foam/solids4foam/pull/870) in [solids4foam/solids4foam](https://github.com/solids4foam/solids4foam)
-3. 🗣 Commented on [#876](https://github.com/solids4foam/solids4foam/pull/876#issuecomment-7704585072) in [solids4foam/solids4foam](https://github.com/solids4foam/solids4foam)
-4. 🗣 Commented on [#870](https://github.com/solids4foam/solids4foam/pull/870#issuecomment-7705765876) in [solids4foam/solids4foam](https://github.com/solids4foam/solids4foam)
-5. ℹ️ Merged PR [#876](https://github.com/solids4foam/solids4foam/pull/876) in [solids4foam/solids4foam](https://github.com/solids4foam/solids4foam)
+1. ℹ️ Merged PR [#983](https://github.com/solids4foam/solids4foam/pull/983) in [solids4foam/solids4foam](https://github.com/solids4foam/solids4foam)
+2. ℹ️ Merged PR [#978](https://github.com/solids4foam/solids4foam/pull/978) in [solids4foam/solids4foam](https://github.com/solids4foam/solids4foam)
+3. 🗣 Commented on [#983](https://github.com/solids4foam/solids4foam/pull/983#issuecomment-8199231237) in [solids4foam/solids4foam](https://github.com/solids4foam/solids4foam)
+4. 🗣 Commented on [#983](https://github.com/solids4foam/solids4foam/pull/983#issuecomment-8199093435) in [solids4foam/solids4foam](https://github.com/solids4foam/solids4foam)
+5. ℹ️ Assigned PR [#985](https://github.com/solids4foam/solids4foam/pull/985) in [solids4foam/solids4foam](https://github.com/solids4foam/solids4foam)
 <!--END_SECTION:activity-->
 
 ## Metrics
